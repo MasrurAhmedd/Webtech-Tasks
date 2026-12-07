@@ -8,10 +8,10 @@ session_start();
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Login Form</title>
 </head>
-<body>
-
+<body>        
+     
 	<form action="../controllers/LoginController.php" method="post" novalidate>
-		Username: <input type="text" name="username">
+		Username: <input type="text" name="username" value="<?php echo htmlspecialchars($_SESSION['username'] ?? '', ENT_QUOTES, 'UTF-8'); ?>">
 		Password: <input type="password" name="password">
 		<input type="submit" value="Login">
 		<?php
